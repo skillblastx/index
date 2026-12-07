@@ -277,11 +277,13 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .sbx-footer__redes a { transition: none; }
+  .sbx-footer__redes a {
+    transition: none;
+  }
 }
 
 .contacto {
-  background: white ;
+  background: white;
   overflow: hidden;
 }
 
@@ -303,10 +305,23 @@ body {
 }
 
 @keyframes latido {
-  0%, 100% { transform: scale(1); }
-  15%      { transform: scale(1.25); }
-  30%      { transform: scale(1); }
-  45%      { transform: scale(1.15); }
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  15% {
+    transform: scale(1.25);
+  }
+
+  30% {
+    transform: scale(1);
+  }
+
+  45% {
+    transform: scale(1.15);
+  }
 }
 
 .contacto__boton {
@@ -366,8 +381,15 @@ body {
 }
 
 @keyframes flotar {
-  0%, 100% { transform: translateY(0); }
-  50%      { transform: translateY(-10px); }
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
 }
 
 .contacto a:focus-visible {
@@ -383,11 +405,13 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .contacto__corazon,
   .contacto__personajes,
   .contacto__globo {
     animation: none;
   }
+
   .contacto__boton,
   .contacto__redes a {
     transition: none;
@@ -1083,7 +1107,9 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .tabla-eventos__tabla tbody tr { transition: none; }
+  .tabla-eventos__tabla tbody tr {
+    transition: none;
+  }
 }
 
 @media (max-width: 767.98px) {
@@ -1617,6 +1643,7 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .hero::before,
   .hero-content,
   .title-box,
@@ -1629,5 +1656,114 @@ body {
   .banlist .carta-info img {
     width: 56px;
     height: 78px;
+  }
+}
+
+.ilustradores-section {
+  background: #f8f8fa;
+  color: #171717;
+}
+
+.ilustradores-header {
+  max-width: 650px;
+}
+
+.ilustradores-etiqueta,
+.artista-numero {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #85818d;
+}
+
+.ilustradores-titulo {
+  margin-top: 12px;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 800;
+}
+
+.ilustradores-intro {
+  color: #77737d;
+}
+
+.artista-bloque {
+  padding: 30px 0;
+  border-top: 1px solid #dedce2;
+}
+
+.artista-encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.artista-encabezado h3 {
+  margin: 8px 0 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.artista-enlace {
+  color: #171717;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid #171717;
+  padding-bottom: 4px;
+  transition: color 0.3s;
+}
+
+.artista-enlace:hover {
+  color: #8b63b5;
+  border-color: #8b63b5;
+}
+
+.cartas-carrusel {
+  display: flex;
+  gap: 18px;
+  overflow-x: auto;
+  padding: 5px 5px 18px;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #b9b4c1 #eceaf0;
+}
+
+.carta-obra {
+  flex: 0 0 170px;
+  scroll-snap-align: start;
+}
+
+.carta-obra img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  background: #eeedf1;
+  border-radius: 4px;
+  transition: transform 0.3s ease;
+}
+
+.carta-obra:hover img {
+  transform: translateY(-5px);
+}
+
+.carta-obra span {
+  display: block;
+  margin-top: 10px;
+  color: #85818d;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 576px) {
+  .artista-encabezado h3 {
+    font-size: 1.4rem;
+  }
+
+  .carta-obra {
+    flex-basis: 140px;
   }
 }
